@@ -1,0 +1,372 @@
+/* ========== NAVBAR - full width, fixed at top, same on all pages ========== */
+#nav-container.navbar,
+#nav-container {
+  position: fixed !important;
+  top: 0 !important;
+  left: 0 !important;
+  right: 0 !important;
+  width: 100% !important;
+  z-index: 1050 !important;
+  background-color: #f8f9fc !important;
+  background-image: none !important;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08) !important;
+  border: none !important;
+  border-radius: 0 !important;
+  padding: 10px 0 !important;
+  margin: 0 !important;
+}
+
+#nav-container .container,
+#nav-container .container-fluid {
+  max-width: 100% !important;
+  width: 100% !important;
+  padding-left: 24px !important;
+  padding-right: 24px !important;
+  margin: 0 !important;
+}
+
+#nav-container .navbar-brand {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin: 0;
+}
+
+#nav-container h3 {
+  color: transparent !important;
+  font-size: 26px;
+  font-weight: 700;
+  background-image: linear-gradient(90deg, #ff8c00, #e6392b);
+  -webkit-background-clip: text;
+  background-clip: text;
+  margin: 0;
+  line-height: 1.1;
+}
+
+#nav-container h3::first-letter {
+  font-size: 38px;
+}
+
+#nav-container a {
+  text-decoration: none !important;
+}
+
+#nav-container svg {
+  height: 16px;
+  width: 16px;
+  margin-left: 4px;
+  vertical-align: middle;
+}
+
+/* Soft beige pill buttons */
+#basic-navbar-nav {
+  display: flex;
+  align-items: center;
+}
+
+#basic-navbar-nav .nav-link,
+#basic-navbar-nav .dropdown-toggle {
+  color: #d4729b !important;
+  background-color: #f5e8b0 !important;
+  margin: 0 5px;
+  padding: 7px 16px !important;
+  border-radius: 8px !important;
+  font-size: 14px;
+  font-weight: 600;
+  transition: all 0.2s ease;
+}
+
+#basic-navbar-nav .nav-link:hover,
+#basic-navbar-nav .dropdown-toggle:hover {
+  background-color: #f0d98a !important;
+  color: #c45a85 !important;
+  transform: none;
+  box-shadow: none;
+  text-decoration: none !important;
+}
+
+#basic-navbar-nav .dropdown-menu {
+  border-radius: 8px;
+  border: none;
+  box-shadow: 0 6px 20px rgba(0, 0, 0, 0.1);
+  padding: 6px;
+}
+
+#basic-navbar-nav .dropdown-item {
+  border-radius: 6px;
+  padding: 8px 14px !important;
+  color: #333;
+  font-size: 14px;
+}
+
+#basic-navbar-nav .dropdown-item:hover {
+  background-color: #f5e8b0;
+}
+
+/* Blue Sign-Out button */
+#nav-container .btn-primary {
+  background-color: #0d6efd !important;
+  border: none !important;
+  border-radius: 8px !important;
+  padding: 8px 18px !important;
+  font-weight: 600;
+}
+
+#nav-container .btn-primary a {
+  color: #ffffff !important;
+  font-size: 14px;
+  font-style: normal;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  gap: 4px;
+}
+
+#nav-container .btn-primary:hover {
+  background-color: #0b5ed7 !important;
+}
+
+div[data-bs-popper="static"] a {
+  white-space: normal;
+  width: 180px;
+}
+
+/* ========== existing page styles ========== */
+
+#landPage-container {
+  padding: 50px;
+}
+
+#button-container {
+  display: flex;
+  justify-content: center;
+}
+
+#footer {
+  border: none;
+  background-image: linear-gradient(transparent, blue);
+}
+
+#footer-container {
+  display: flex;
+  justify-content: space-evenly;
+  align-items: center;
+}
+#footer-container ol,
+ul {
+  list-style-type: none;
+  display: flex;
+  flex-direction: column;
+  align-items: start;
+}
+
+#footer-container ol > li {
+  font-size: 20px;
+}
+#footer-container ol > li:hover {
+  font-style: italic;
+  transform: scale(1.1);
+  cursor: pointer;
+  text-decoration-line: underline;
+}
+
+/* register / login form container (signin & signup pages only) */
+#form-container {
+  padding: 30px;
+  width: 100vw;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  background-image: url("https://img.freepik.com/free-photo/black-friday-sales-sign-neon-light_23-2151833076.jpg?semt=ais_user_personalization&w=740&q=80");
+  background-size: cover;
+  background-repeat: no-repeat;
+  background-position: center;
+}
+
+#form {
+  width: 600px;
+  border: 1px solid black;
+  padding: 20px;
+  -webkit-backdrop-filter: blur(20px);
+  backdrop-filter: blur(20px);
+  box-shadow: 4px 4px 4px aliceblue;
+  border-radius: 10px 50px;
+}
+
+#form > h1 {
+  text-align: center;
+  text-shadow: 2px 2px 2px aliceblue;
+  font-size: 40px;
+  font-style: italic;
+}
+
+#form > h1::first-letter {
+  font-size: 60px;
+}
+
+#form label {
+  color: aliceblue;
+  font-size: 20px;
+  font-weight: bold;
+  font-style: italic;
+}
+
+/* ==========================================================================
+   AddPost & ViewPost - Full page background only
+   ========================================================================== */
+
+.add-post-page,
+.view-posts-page {
+  min-height: 100vh;
+  background-image: url("https://img.freepik.com/free-photo/black-friday-sales-sign-neon-light_23-2151833076.jpg?semt=ais_user_personalization&w=1920&q=80");
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  padding: 90px 0 20px 0;
+  color: #f0f0ff;
+}
+
+/* REMOVE background image / dark panel behind the AddPost form */
+.add-post-page #form-container {
+  background-image: none !important;
+  background-color: transparent !important;
+  box-shadow: none !important;
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+  border-radius: 0 !important;
+  padding: 20px !important;
+  width: auto !important;
+  height: auto !important;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+/* Form card itself - slight glass effect so form is readable */
+.add-post-page #form {
+  background-color: rgba(20, 20, 45, 0.85);
+  border: 1px solid rgba(100, 120, 255, 0.25);
+  -webkit-backdrop-filter: blur(14px);
+  backdrop-filter: blur(14px);
+  border-radius: 16px 32px;
+  padding: 30px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+}
+
+.add-post-page .form-label {
+  color: #d0d0ff;
+  text-shadow: 0 1px 3px rgba(0, 0, 0, 0.6);
+}
+
+/* View posts - no extra panel behind cards */
+.view-posts-page .container {
+  background-color: transparent !important;
+  box-shadow: none !important;
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+}
+
+.view-posts-page [style*="gridTemplateColumns"] {
+  background-color: transparent !important;
+  box-shadow: none !important;
+  -webkit-backdrop-filter: none !important;
+  backdrop-filter: none !important;
+  padding: 1rem !important;
+}
+
+/* Cards - light style */
+.view-posts-page .card {
+  background-color: rgba(255, 255, 255, 0.92) !important;
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  color: #1a1a2e;
+  -webkit-backdrop-filter: blur(8px);
+  backdrop-filter: blur(8px);
+  border-radius: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
+  transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.view-posts-page .card:hover {
+  transform: translateY(-6px);
+  box-shadow: 0 16px 40px rgba(0, 0, 0, 0.35);
+}
+
+.view-posts-page .card-title {
+  color: #1a1a2e;
+  font-weight: 700;
+  font-size: 1.15rem;
+}
+
+.view-posts-page .card-subtitle,
+.view-posts-page .text-muted {
+  color: #5a5a7a !important;
+}
+
+.view-posts-page .card-text {
+  color: #2d2d44;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+
+.view-posts-page .card-text small,
+.view-posts-page .card-text .text-muted {
+  color: #6b6b8a !important;
+  font-size: 0.85rem;
+}
+
+/* Headings */
+.add-post-page h1,
+.view-posts-page h1 {
+  color: white;
+  text-shadow: 0 0 12px rgba(120, 120, 255, 0.7);
+  font-weight: bold;
+  letter-spacing: 0.5px;
+}
+/* ========== Admin Home page - full height carousel ========== */
+.admin-home-page {
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+}
+
+.home-carousel-wrapper {
+  margin-top: 70px; /* space for fixed navbar */
+  height: calc(100vh - 70px);
+  width: 100%;
+  overflow: hidden;
+}
+
+.home-full-carousel,
+.home-full-carousel .carousel-inner,
+.home-full-carousel .carousel-item {
+  height: 100% !important;
+}
+
+.carousel-img-wrapper {
+  height: 100%;
+  width: 100%;
+}
+
+.carousel-full-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.home-full-carousel .carousel-caption {
+  background: rgba(0, 0, 0, 0.45);
+  border-radius: 12px;
+  padding: 16px 24px;
+  bottom: 40px;
+}
+
+.home-full-carousel .carousel-caption h3 {
+  font-size: 1.8rem;
+  font-weight: 700;
+}
+
+.home-full-carousel .carousel-caption p {
+  font-size: 1.05rem;
+  margin-bottom: 0;
+}
